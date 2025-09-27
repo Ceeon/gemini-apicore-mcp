@@ -1,0 +1,49 @@
+# Source files
+src/
+tsconfig.json
+*.ts
+!*.d.ts
+
+# Development files
+.env*
+test*
+debug*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+.nyc_output
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Development dependencies
+node_modules/
+
+# Generated test images
+generated_images/
+outputs/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# Git
+.git/
+.gitignore

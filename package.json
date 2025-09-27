@@ -1,0 +1,60 @@
+{
+  "name": "gemini-apicore-mcp",
+  "version": "1.0.1",
+  "description": "Gemini MCP Server for APICore - 基于 APICore 渠道的 Gemini 2.5 Flash Image 图片处理服务",
+  "main": "dist/index.js",
+  "bin": {
+    "gemini-apicore-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "watch": "tsx watch src/index.ts",
+    "test": "node dist/index.js --test"
+  },
+  "keywords": [
+    "mcp",
+    "gemini",
+    "apicore",
+    "ai",
+    "image-processing",
+    "image-generation",
+    "llm",
+    "claude",
+    "typescript",
+    "nano-banana"
+  ],
+  "author": "chengfeng2025",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengfeng2025/gemini-apicore-mcp.git"
+  },
+  "homepage": "https://github.com/chengfeng2025/gemini-apicore-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/chengfeng2025/gemini-apicore-mcp/issues"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "axios": "^1.6.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.3.1",
+    "sharp": "^0.33.0",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

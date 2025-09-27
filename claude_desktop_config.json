@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gemini-apicore": {
+      "command": "node",
+      "args": ["/Users/chengfeng/Desktop/图形mcp/apicore/dist/index.js"],
+      "env": {
+        "APICORE_API_KEY": "sk-your-apicore-key",
+        "OUTPUT_DIR": "~/Desktop/generated_images",
+        "DEBUG": "false"
+      }
+    }
+  }
+}
